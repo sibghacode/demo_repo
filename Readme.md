@@ -64,3 +64,6 @@ GitHub: [Your GitHub Profile](https://github.com/your-username)
 ---
 
 ⭐ If you find this repository useful, feel free to star it!
+## local development
+
+ 1. open index.html in your browser
